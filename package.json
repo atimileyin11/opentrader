@@ -30,8 +30,8 @@
     "vitest": "^3.2.3"
   },
   "scripts": {
-    "dev": "moon run :dev",
-    "build": "moon run :build",
+    "dev": "node init && moon run :dev",
+    "build": "node init && moon run :build",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "test": "vitest",

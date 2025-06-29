@@ -65,7 +65,7 @@ import {
   aw as ke,
   ax as Ve,
   ay as Me,
-} from "./index-z8i-DwJ8.js";
+} from "./index-DTKnr6h1.js";
 function Qe(e, n, t) {
   return x(e)
     .minus(n)
@@ -310,7 +310,7 @@ const ut = ["children", "value", "component", "color", "variant", "size", "slots
         t(ye(u.symbolId));
       },
       l = a.find((u) => u.symbolId === i);
-    return s.jsx(be, { exchangeCode: r, isDemoAccount: !1, onChange: c, value: l || null, disabled: e });
+    return s.jsx(be, { exchangeCode: r, isDemoAccount: o, onChange: c, value: l || null, disabled: e });
   },
   xt = 36,
   B = ({ width: e = "100%", withLabel: n }) => {

@@ -32,7 +32,7 @@ import {
   z as J,
   E as K,
   A as V,
-} from "./index-z8i-DwJ8.js";
+} from "./index-DTKnr6h1.js";
 import {
   s as X,
   a as G,
@@ -51,7 +51,7 @@ import {
   i as rs,
   j as as,
   G as ds,
-} from "./SimpleGridForm-VBPFe0d2.js";
+} from "./SimpleGridForm-BUsQPU4Z.js";
 function us(t) {
   const { gridLines: o, symbolId: n, exchangeAccountId: c, botName: i } = t,
     { currencyPairSymbol: e } = F(n);

@@ -38,7 +38,7 @@ import {
   L as ss,
   E as es,
   A as ts,
-} from "./index-z8i-DwJ8.js";
+} from "./index-DTKnr6h1.js";
 import {
   s as is,
   a as I,
@@ -57,7 +57,7 @@ import {
   i as bs,
   j as xs,
   G as ys,
-} from "./SimpleGridForm-VBPFe0d2.js";
+} from "./SimpleGridForm-BUsQPU4Z.js";
 function Ps(d) {
   const { gridLines: o, symbolId: e, exchangeAccountId: i, botName: n } = d,
     { currencyPairSymbol: c } = G(e);
